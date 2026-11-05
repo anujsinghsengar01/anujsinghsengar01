@@ -2,13 +2,13 @@
 
 <h1>Anuj Singh Sengar</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=B.Tech+CSE+%7C+AI+Specialization;Java+%7C+300%2B+DSA+Problems+Solved;Building+BalanceBuddy+%26+miniDB;Building+Real-World+Solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=B.Tech+CSE+%7C+AI+Specialization;Java+%7C+400%2B+DSA+Problems+Solved;Building+BalanceBuddy+%26+miniDB;Building+Real-World+Solutions" alt="Typing SVG" />
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=anujsinghsengar01&label=Profile%20views&color=0e75b6&style=flat-square" alt="profile views" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/DSA-300%2B%20Solved-success?style=flat-square" />
+<img src="https://img.shields.io/badge/DSA-400%2B%20Solved-success?style=flat-square" />
 
 </div>
 
@@ -20,7 +20,7 @@
 
 - 🎓 B.Tech CSE — AI Specialization
 
-- 🧩 Data Structure - 300+ LeetCode Problem Solved
+- 🧩 Data Structure - 400+ LeetCode Problem Solved
 
 - 👨‍💻 All of my projects are available at [COMING SOON]
 
