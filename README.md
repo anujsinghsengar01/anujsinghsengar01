@@ -26,7 +26,7 @@
 
 - 🚀 Built real stuff: BalanceBuddy, MiniDB
 
-- ⚙️ Backend - Java, Spring Boot, MySQL,MongoDB,SupaBase
+- ⚙️ Backend - Java, Spring Boot, MySQL,SupaBase
 
 - 📫 How to reach me **anujsinghsenger70@gmail.com**
 
@@ -64,7 +64,7 @@ A database engine written from scratch, with SQL-like querying implemented at th
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,html,react,mysql,mongodb,git,tensorflow&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,spring,js,ts,html,react,mysql,postgres,supabase,docker,cloudflare,git,github&theme=dark" />
 
 </div>
 
